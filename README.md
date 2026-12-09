@@ -1,4 +1,4 @@
-# ONI AI — agent thử nghiệm an toàn
+# ONI AI — CHƯƠNG TRÌNH THỬ NGHIỆM AI CHƠI OXYGEN NOT INCLUDED
 
 Agent Python chạy **một chu kỳ rồi thoát**: đọc colony → Groq đề xuất tác vụ → Jev chọn ID → kiểm tra → preview → thực hiện nếu được phép → đọc lại và xác minh → lưu trạng thái và JSONL.
 
